@@ -1,0 +1,70 @@
+{
+  "info": {
+    "_postman_id": "1ceb18df-a575-4ce7-8f2e-2778921da53c",
+    "name": "GenAI Agent APIs",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exported_at": "2025-08-19T04:57:19.189856"
+  },
+  "item": [
+    {
+      "name": "Analyze Blogs",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "x-api-key",
+            "value": "{{api_key}}"
+          }
+        ],
+        "url": {
+          "raw": "{{base_url}}/api/analyze-blogs",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "analyze-blogs"
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"posts\": [\n    \"a\",\n    \"b\"\n  ]\n}"
+        }
+      }
+    },
+    {
+      "name": "Recommend Keywords",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "x-api-key",
+            "value": "{{api_key}}"
+          }
+        ],
+        "url": {
+          "raw": "{{base_url}}/api/recommend-keywords",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "recommend-keywords"
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"draft_text\": \"hello\"\n}"
+        }
+      }
+    }
+  ]
+}
